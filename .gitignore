@@ -1,0 +1,26 @@
+# Загруженные картинки постов (хранятся на сервере)
+uploads/
+
+# Dependencies
+node_modules/
+webapp/node_modules/
+
+# Environment & secrets (ВАЖНО: не коммитить!)
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+webapp/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
